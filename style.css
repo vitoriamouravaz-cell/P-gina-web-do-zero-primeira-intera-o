@@ -1,15 +1,45 @@
+:root {
+  --cor-primaria: #f7f4d8;
+  --cor-secundaria: #f7f4d8;
+  --cor-fundo: #FFFFFF;
+  --cor-texto: #523317;
+  --cor-contraste: #FFFFFF;
+  --cor-botao: #f7f4d8;
+}
+
+.tema-escuro{
+  --cor-primaria: #f7f4d8;
+  --cor-secundaria: #f7f4d8;
+  --cor-fundo: #302c2c;
+  --cor-texto: #d3c5ba;
+  --cor-contraste: #252424;
+  --cor-botao: #242422;
+}
+
+.tema-escuro a {
+  color: var(--cor-secundaria);
+}
+
+.tema-escuro p {
+  color: var(--cor-texto)
+}
+
+.tema-escuro header p {
+  color: var(--cor-contraste)
+}
+
 header{
-    background-color: #C7F2C4;
-    color: #153F0B ;
+    background-color: var(--cor-primaria);
+    color: var(--cor-contraste);
     text-align: center;
     max-width: 800px;
     margin: 0 auto;
     padding: 16px;
-    border: 5px solid #cc6ce9;
+    border: 5px solid var(--cor-primaria);
  }
  main {
-  background-color: #FFFFFF;
-  color: #153F0B;
+  background-color: var(--cor-fundo);
+  color: var(--cor-primaria);
   max-width: 800px;
   margin: 0 auto;
   padding: 16px;}
