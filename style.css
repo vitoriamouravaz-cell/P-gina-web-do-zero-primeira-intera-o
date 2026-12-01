@@ -1,5 +1,5 @@
 :root {
-  --cor-primaria: #f7f4d8;
+  --cor-primaria: #775334;;
   --cor-secundaria: #f7f4d8;
   --cor-fundo: #FFFFFF;
   --cor-texto: #523317;
@@ -8,10 +8,10 @@
 }
 
 .tema-escuro{
-  --cor-primaria: #f7f4d8;
+  --cor-primaria: #8ebd7f;;
   --cor-secundaria: #f7f4d8;
   --cor-fundo: #302c2c;
-  --cor-texto: #d3c5ba;
+  --cor-texto: #faffd1;
   --cor-contraste: #252424;
   --cor-botao: #242422;
 }
@@ -53,3 +53,13 @@ header{
   height: 150px;
 
  }
+
+ .btn-tema-escuro {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  font-size: 32px;
+  padding: 12px;
+  background-color: var(--cor-primaria);
+  border-radius: 50%;
+}
