@@ -17,14 +17,21 @@ botoes.forEach(function(botao){
 })
 
 const btnTemaEscuro = document.querySelector(".btn-tema-escuro");
+const corpoPagina = document.body;
+
+// Mantém o tema salvo ao recarregar a página
+if (localStorage.getItem("tema") === "escuro") {
+    corpoPagina.classList.add("tema-escuro");
+}
 
 btnTemaEscuro.addEventListener("click", mudaTema);
 
 function mudaTema() {
-    const corpoPagina = document.body;
+    corpoPagina.classList.toggle("tema-escuro");
+
     if (corpoPagina.classList.contains("tema-escuro")) {
-        corpoPagina.classList.remove("tema-escuro");
-    } else{
-        corpoPagina.classList.add("tema-escuro");
+        localStorage.setItem("tema", "escuro");
+    } else {
+        localStorage.setItem("tema", "claro");
     }
 }
