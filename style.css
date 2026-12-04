@@ -1,15 +1,15 @@
 :root {
   --cor-primaria: #775334;;
   --cor-secundaria: #f7f4d8;
-  --cor-fundo: #FFFFFF;
+  --cor-fundo: #fff8e0;
   --cor-texto: #523317;
   --cor-contraste: #FFFFFF;
   --cor-botao: #f7f4d8;
 }
 
 .tema-escuro{
-  --cor-primaria: #8ebd7f;;
-  --cor-secundaria: #f7f4d8;
+  --cor-primaria: #c0ab90;;
+  --cor-secundaria: #fdfced;
   --cor-fundo: #302c2c;
   --cor-texto: #faffd1;
   --cor-contraste: #252424;
